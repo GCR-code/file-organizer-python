@@ -1,4 +1,4 @@
-# 📁 File Organizer
+# File Organizer
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 
@@ -111,6 +111,6 @@ CATEGORIES = {
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Chathil Rajarathna
